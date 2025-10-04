@@ -1,0 +1,64 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+// Buttons as mixins
+// @mixin btn-primary {
+//   background: v.$primary;
+//   color: white;
+//   padding: v.$spacer v.$spacer * 2;
+//   border-radius: 6px;
+//   border: none;
+//   cursor: pointer;
+//   font-weight: 500;
+
+//   &:hover {
+//     background: darken(v.$primary, 10%);
+//   }
+// }
+
+// _component.scss
+@mixin btn-primary($padding-vertical: v.$spacer * 1.5, $padding-horizontal: v.$spacer * 3) {
+  background: v.$primary;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  padding: $padding-vertical $padding-horizontal;
+  transition: background 0.3s;
+
+  &:hover {
+    background: darken(v.$primary, 10%);
+  }
+}
+
+
+@mixin btn-secondary {
+  background: v.$secondary;
+  color: white;
+  padding: v.$spacer v.$spacer * 2;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+
+  &:hover {
+    background: lighten(v.$secondary, 10%);
+  }
+}
+
+// Invoice card
+@mixin invoice-card {
+  @include m.card;
+  margin: v.$spacer * 2 0;
+
+  .title {
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+
+  .amount {
+    font-size: 1.1rem;
+    color: v.$primary;
+  }
+}

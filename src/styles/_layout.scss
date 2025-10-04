@@ -1,0 +1,29 @@
+@use './_variables.scss' as v;
+@use './_mixins.scss' as m;
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 v.$spacer * 2;
+}
+
+.grid {
+  display: grid;
+  gap: v.$spacer * 2;
+}
+
+.grid-2 {
+  grid-template-columns: 1fr 1fr;
+
+  @include m.responsive(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+
+  @include m.responsive(md) {
+    grid-template-columns: 1fr;
+  }
+}

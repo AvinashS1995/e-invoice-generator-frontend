@@ -1,0 +1,26 @@
+@use './_variables' as v;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin card($padding: v.$spacer * 2, $radius: 8px) {
+  background: #fff;
+  padding: $padding;
+  border-radius: $radius;
+  box-shadow: v.$shadow-sm;
+}
+
+@mixin responsive($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: 600px) { @content; }
+  }
+  @if $breakpoint == md {
+    @media (max-width: 900px) { @content; }
+  }
+  @if $breakpoint == lg {
+    @media (max-width: 1200px) { @content; }
+  }
+}

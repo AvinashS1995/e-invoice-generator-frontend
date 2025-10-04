@@ -1,0 +1,48 @@
+// 🌐 Modern Minimalist
+.theme-modern {
+  font-family: $font-base;
+  background: #fff;
+  color: #222;
+
+  .invoice-header {
+    border-bottom: 2px solid $primary;
+    padding-bottom: $spacer * 2;
+  }
+
+  .invoice-items th {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+// 🏢 Corporate Professional
+.theme-corporate {
+  font-family: $font-alt;
+  background: $light-bg;
+  color: #333;
+
+  .invoice-header {
+    border-bottom: 2px solid #333;
+  }
+
+  .invoice-items th {
+    background: #333;
+    color: #fff;
+  }
+}
+
+// 🎨 Creative Designer
+.theme-creative {
+  font-family: 'Courier New', monospace;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #222;
+
+  .invoice-header {
+    border-bottom: 2px dashed $accent;
+  }
+
+  .invoice-items th {
+    background: $accent;
+    color: #fff;
+  }
+}
